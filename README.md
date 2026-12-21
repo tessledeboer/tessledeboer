@@ -10,8 +10,6 @@ I've been engaged in research since my time at Juniata College in the chemistry 
 I'm most interested in developing new anti-cancer therapies and defining tumor-immune mechanisms using physiollogically relevant models to create tangible benefits for patients. 
 
 
-In my free time, I enjoy running, biking, being in a body of water outdoors, meeting new people, and travelling. 
-
 [LinkedIn](https://www.linkedin.com/in/tessledeboer)
  [ORCID](https://orcid.org/0009-0004-2115-3986)
  [Email](qtv4qt@virginia.edu)
