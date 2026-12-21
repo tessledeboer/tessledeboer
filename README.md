@@ -1,4 +1,4 @@
-## Hi! I'm Tess. 
+Hi! I'm Tess. 
 
 <--
 I'm the first PhD student in Dr. Alley May's lab, co-mentored by Dr. Dan Gioeli in the department of Urology at the University of Virginia.
@@ -13,7 +13,6 @@ I'm most interested in developing new anti-cancer therapies and determining tumo
 In my free time, I enjoy running, biking, being in a body of water outdoors, meeting new people, and travelling. 
 
 [LinkedIn](https://www.linkedin.com/in/tessledeboer)
-[ORCID](https://orcid.org/0009-0004-2115-3986)
-[email](qtv4qt@virginia.edu)
+ [ORCID](https://orcid.org/0009-0004-2115-3986)
+ [Email](qtv4qt@virginia.edu)
 
--->
