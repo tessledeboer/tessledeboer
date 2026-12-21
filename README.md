@@ -1,6 +1,5 @@
-Hi! I'm Tess. 
+Hi!
 
-<--
 I'm the first PhD student in Dr. Alley May's lab, co-mentored by Dr. Dan Gioeli in the department of Urology at the University of Virginia.
 I'm currently investigating the tumor-immune crosstalk and molecular drivers in clear cell renal cell carcinoma to identify therapeutic vulnerabilities. 
 I use patient tissue spatial transcriptomic data with CosMx Nanostring analysis and R to determine cell states involved in clear cell to sarcomatoid RCC transition. 
